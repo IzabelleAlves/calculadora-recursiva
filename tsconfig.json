@@ -1,0 +1,22 @@
+{
+  "compilerOptions": {
+    /* Configurações Essenciais para o Navegador */
+    "target": "es6", // Compila para uma versão moderna do JS compatível com navegadores.
+    "lib": [
+      "dom",
+      "es6"
+    ], // Inclui as definições de tipo para o DOM (ex: 'document') e ES6.
+    "outDir": "./dist", // Pasta de saída para os arquivos .js compilados.
+    "rootDir": "./src", // Pasta onde seus arquivos .ts estão localizados.
+    /* Qualidade de Código e Checagem de Tipos */
+    "strict": true, // Habilita todas as checagens de tipo estritas (recomendado).
+    "esModuleInterop": true, // Melhora a compatibilidade entre diferentes tipos de módulos.
+    "forceConsistentCasingInFileNames": true, // Garante que os nomes de arquivos sejam consistentes.
+    /* Configuração de Módulos (Opcional, mas boa prática) */
+    "module": "es2015", // Usa o sistema de módulos padrão do navegador.
+    "moduleResolution": "node", // Como o TS procura por módulos.
+  },
+  "include": [
+    "src/**/*"
+  ] // Diz ao compilador para incluir todos os arquivos dentro da pasta 'src'.
+}
